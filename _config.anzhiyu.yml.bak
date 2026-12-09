@@ -4,7 +4,7 @@ menu:
 
   # AI:
   #   自建ChatGPT: http://chatgpt.geekswg.top/ || anzhiyu-icon-link
-  #   Stable Diffusion Online: https://stablediffusionweb.com/ || anzhiyu-icon-link
+  #   Stable Diffusion Online: https://yeri.ai/ || anzhiyu-icon-link
   #   文心一言: https://yiyan.baidu.com/ || anzhiyu-icon-link
   #   文心一格: https://yige.baidu.com/ || anzhiyu-icon-link
   #   WPS-AI: https://ai.wps.cn/ || anzhiyu-icon-link
@@ -89,7 +89,7 @@ nav:
           link: https://bing.com/create
           icon: /imgs/avatar.webp
         - name: Stable Diffusion Online
-          link: https://stablediffusionweb.com/
+          link: https://yeri.ai/
           icon: /imgs/avatar.webp
         - name: 文心一言
           link: https://yiyan.baidu.com/
